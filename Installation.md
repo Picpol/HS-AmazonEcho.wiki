@@ -1,5 +1,6 @@
-Grundvoraussetzung für alle folgenden Schritte ist, dass ein Amazon-Account vorhanden ist. Es wird davon ausgegangen, dass bereits für alle folgenden Amazon-Dienste vorab das Konto jeweils eingerichtet wurde, die Einrichtung dieser ist nicht Bestandteil dieser Anleitungen.
-Zur Anbindung muss man sich einen freien Port aussuchen (im weiteren Dokument als PORTXXXXX bezeichnet), welchen man in seinem Internet-Router auf seinen Gira Homeserver weiterleitet.
+Grundvoraussetzung für alle folgenden Schritte ist, dass ein Amazon-Account vorhanden ist. Es wird davon ausgegangen, dass bereits für alle folgenden Amazon-Dienste vorab das Konto jeweils eingerichtet wurde, die Einrichtung dieser ist nicht Bestandteil dieser Anleitungen.  
+Zur Anbindung muss man sich einen freien Port aussuchen (im weiteren Dokument als PORTXXXXX bezeichnet), welchen man in seinem Internet-Router auf seinen Gira Homeserver weiterleitet.  
+Des Weiteren muss ein "beliebiger" Text als Access Token (im weiteren Dokument als TOKEN bezeichnet) für den Zugriff von aussen gewählt werden.  
 
 ## Voraussetzungen  
 Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Einrichtung beginnst: 
@@ -16,7 +17,7 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 4. Arbeitsblatt im grafischen Logikeditor anlegen und Baustein auf das Arbeitsblatt ziehen und wie folgt "verknüpfen":
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/hsLogikbaustein.png|alt=Homeserver Logikbaustein]]  
 Bausteineingang 2 mit PORTXXXXX belegen  
-Bausteineingang 3 beliebigen Text als Access Token eintragen (quasi als Passwort) dieser gewählte Text muss auch in der AWS-Lambda Function eingetragen werden
+Bausteineingang 3 mit TOKEN belegen
 
 
 
