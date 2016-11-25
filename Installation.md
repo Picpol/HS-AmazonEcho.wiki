@@ -7,5 +7,14 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 * Amazon Echo oder Amazon Dot
 * Weiterleitung von PORTXXXXX vom Router auf einen freien Port am Gira Homeserver
 
-## Logikbaustein installieren
+## Logikbaustein installieren  
+**Achtung:** Der Baustein verwendet aus dem freien Nummernbereich die **Bausteinnummer 10013** bitte vor dem Import **prüfen ob diese bereits vergeben ist**!  
+
+1. Hsl-Datei "10013_Amazon Echo (10013)_V0.1.hsl" downloaden
+2. Importieren des Logibausteins im "Gira Experten" - der Baustein wird in die Rubrik "#WJL" einsortiert
+3. Anlegen von zwei internen Kommunikationsobjekten "Amazon Echo Start/Stop" (1-bit) und "Amazon Echo Log" (14-Byte Text)
+4. Arbeitsblatt im grafischen Logikeditor anlegen
+[[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/hsLogikbaustein.png|alt=Homeserver Logikbaustein]]
+
+
 
