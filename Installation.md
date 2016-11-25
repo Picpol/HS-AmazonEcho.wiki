@@ -1,12 +1,17 @@
 Grundvoraussetzung für alle folgenden Schritte ist, dass ein Amazon-Account vorhanden ist. Es wird davon ausgegangen, dass bereits für alle folgenden Amazon-Dienste vorab das Konto jeweils eingerichtet wurde, die Einrichtung dieser ist nicht Bestandteil dieser Anleitungen.  
-Zur Anbindung muss man sich einen freien Port aussuchen (im weiteren Dokument als PORTXXXXX bezeichnet), welchen man in seinem Internet-Router auf seinen Gira Homeserver weiterleitet.  
-Des Weiteren muss ein "beliebiger" Text als Access Token (im weiteren Dokument als TOKEN bezeichnet) für den Zugriff von aussen gewählt werden.  
+Für die spätere Kommunikation zwischen dem Logikbaustein und der Lambda-Funktion auf dem Amazon Web Service wird ein SSL-Zertifikat benötigt. Ein "Self-Signed" Zertifikat ist dafür ausreichend. 
+Zur Anbindung muss man sich einen freien Port aussuchen (im weiteren Dokument als <PORTXXXXX> bezeichnet), welchen man in seinem Internet-Router auf seinen Gira Homeserver weiterleitet.  
+Des Weiteren muss ein "beliebiger" Text als Access Token (im weiteren Dokument als <TOKEN> bezeichnet) für den Zugriff von aussen gewählt werden.  
 
 ## Voraussetzungen  
 Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Einrichtung beginnst: 
 * Gira Homeserver Firmware >= 4.4
 * Amazon Echo oder Amazon Dot
-* Weiterleitung von PORTXXXXX vom Router auf den Gira Homeserver
+* Weiterleitung von <PORTXXXXX> vom Router auf den Gira Homeserver
+
+## Self-Signed Zertifikat erstellen
+siehe [Self Signed Zertifikat erstellen](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/testing-an-alexa-skill#h2_sslcert)
+Hierfür kann die Vorlage cert.conf verwendet werden.
 
 ## Logikbaustein installieren  
 **Achtung:** Der Baustein verwendet aus dem freien Nummernbereich die **Bausteinnummer 10013** bitte vor dem Import **prüfen ob diese bereits vergeben ist**!  
@@ -16,8 +21,8 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 3. Anlegen von zwei internen Kommunikationsobjekten "Amazon Echo Start/Stop" (1-bit) und "Amazon Echo Log" (14-Byte Text)
 4. Arbeitsblatt im grafischen Logikeditor anlegen und Baustein auf das Arbeitsblatt ziehen und wie folgt "verknüpfen":
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/hsLogikbaustein.png|alt=Homeserver Logikbaustein]]  
-Bausteineingang 2 mit PORTXXXXX belegen  
-Bausteineingang 3 mit TOKEN belegen
-
+Bausteineingang 2 mit gewählten <PORTXXXXX> belegen  
+Bausteineingang 3 mit gewählten <TOKEN> belegen
+5. 
 
 
