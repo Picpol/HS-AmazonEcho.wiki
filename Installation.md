@@ -39,5 +39,6 @@ Bausteineingang 2 mit gewählten [PORTXXXXX] belegen
 Bausteineingang 3 mit gewählten [TOKEN] belegen
 5. Im "Gira Experten" das Projekt "mit Bilder+Daten+Ansagen" auf den Homeserver übertragen
 6. Bei erfolgreicher Installation erscheint unter der Debug-Seite des Homeservers eine neue Rubrik "Amazon Echo Server". Hinweis: Der Echo-Webservice startet ca. 10 Sekunden zeitverzögert um nicht Probleme mit der Initialiserungsphase des Homeservers zu kommen.
-7. Unter der Rubrik findet man zwei Links:
-
+7. Unter der Rubrik findet man zwei Links:  
+**SSL-Certificate->show** hier wird der Text des SSL-Zertifikats ausgegeben  
+**Appliances configuration->edit** hier kann man die Gerätekonfiguration editieren
