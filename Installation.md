@@ -19,7 +19,8 @@ ASLKJLlkJLKDASLK...
 OIAIASDOASDJ...  
 -----END CERTIFICATE-----  
 
-Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupload Verzeichnis des "Gira Experten Projektes" abgelegt werden.
+Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupload Verzeichnis des "Gira Experten Projektes" abgelegt werden.  
+Falls mit dem Logikbaustein noch kein Zertifikat hochgeladen wird sollte der Server statt mit "https" mit "http" angesprochen werden können.
 
 ## Logikbaustein installieren  
 **Achtung:** Der Baustein verwendet aus dem freien Nummernbereich die **Bausteinnummer 10013** bitte vor dem Import **prüfen ob diese bereits vergeben ist**!  
