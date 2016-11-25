@@ -42,3 +42,6 @@ Bausteineingang 3 mit gewählten [TOKEN] belegen
 7. Unter der Rubrik findet man zwei Links:  
 **SSL-Certificate->show** hier wird der Text des SSL-Zertifikats ausgegeben  
 **Appliances configuration->edit** hier kann man die Gerätekonfiguration editieren
+
+## Amazon
+TODO: Beschreibung muss analog zu [FHEM Punkte 1.3 - 1.6](http://www.fhemwiki.de/wiki/Alexa-Fhem) noch erstellt werden.
