@@ -13,13 +13,13 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 siehe auch:[Self Signed Zertifikat erstellen](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/testing-an-alexa-skill#h2_sslcert)  
 Hierfür kann auch die Vorlage cert.conf verwendet werden.
 Das Zertifikat sollte folgendes aussehen haben:
-`-----BEGIN PRIVATE KEY-----
-ASLKJLlkJLKDASLK...
------END PRIVATE KEY-----
------BEGIN CERTIFICATE-----
-OIAIASDOASDJ...
------END CERTIFICATE-----
-`
+-----BEGIN PRIVATE KEY-----  
+ASLKJLlkJLKDASLK...  
+-----END PRIVATE KEY-----  
+-----BEGIN CERTIFICATE-----  
+OIAIASDOASDJ...  
+-----END CERTIFICATE-----  
+
 Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupload Verzeichnis des "Gira Experten Projektes" abgelegt werden.
 
 ## Logikbaustein installieren  
