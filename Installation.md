@@ -11,12 +11,12 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 **Achtung:** Der Baustein verwendet aus dem freien Nummernbereich die **Bausteinnummer 10013** bitte vor dem Import **prüfen ob diese bereits vergeben ist**!  
 
 1. Hsl-Datei "10013_Amazon Echo (10013)_V0.1.hsl" downloaden
-2. Importieren des Logibausteins im "Gira Experten" - der Baustein wird in die Rubrik "#WJL" einsortiert
+2. Importieren des Logibausteins im "Gira Experten" (Experten neu starten) - der Baustein wird in die Rubrik "#WJL" einsortiert
 3. Anlegen von zwei internen Kommunikationsobjekten "Amazon Echo Start/Stop" (1-bit) und "Amazon Echo Log" (14-Byte Text)
 4. Arbeitsblatt im grafischen Logikeditor anlegen und Baustein auf das Arbeitsblatt ziehen und wie folgt "verknüpfen":
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/hsLogikbaustein.png|alt=Homeserver Logikbaustein]]  
 Bausteineingang 2 mit PORTXXXXX belegen  
-Bausteineingang 3 beliebiegen Text als Access Token eintragen (quasi als Passwort)
+Bausteineingang 3 beliebigen Text als Access Token eintragen (quasi als Passwort) dieser gewählte Text muss auch in der AWS-Lambda Function eingetragen werden
 
 
 
