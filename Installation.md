@@ -22,9 +22,7 @@ ASLKJLlkJLKDASLK...
 OIAIASDOASDJ...  
 -----END CERTIFICATE-----  
 
-Dazu muss evtl. der Inhalt von *.key und *.pem aneinandergehängt werden.
-
-Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupload Verzeichnis des "Gira Experten Projektes" abgelegt werden.  
+Dazu muss der Inhalt der Dateien "private-key.pem" und "certificate.pem" konkateniert und unter dem Dateinamen "**amazonEchoSSL.cert**" im **hsupload** Verzeichnis des "Gira Experten Projektes" abgespeichert werden.  
 Falls mit dem Logikbaustein noch kein Zertifikat hochgeladen wird, kann der Echo-Webservice zwischenzeitlich statt mit "https" mit "http" angesprochen werden.
 
 ## Gira Homeserver - Installation/Konfiguration/Test
