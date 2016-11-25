@@ -1,5 +1,3 @@
-Welcome to the HS-AmazonEcho wiki!
-
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
 _oder Vermögensschäden, die durch das Benutzen des Programms entstehen, es_
 _sei denn diese beruhen auf einem grob fahrlässigen oder vorsätzlichen_
