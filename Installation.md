@@ -27,7 +27,7 @@ Dazu muss evtl. der Inhalt von *.key und *.pem aneinandergehängt werden.
 Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupload Verzeichnis des "Gira Experten Projektes" abgelegt werden.  
 Falls mit dem Logikbaustein noch kein Zertifikat hochgeladen wird, kann der Echo-Webservice zwischenzeitlich statt mit "https" mit "http" angesprochen werden.
 
-## Logikbaustein installieren  
+## Gira Homeserver - Installation/Konfiguration/Test
 **Achtung:** Der Baustein verwendet aus dem freien Nummernbereich die **Bausteinnummer 10013** bitte vor dem Import **prüfen ob diese bereits vergeben ist**!  
 
 1. Hsl-Datei "10013_Amazon Echo (10013)_V0.1.hsl" downloaden
@@ -44,7 +44,10 @@ Bausteineingang 3 mit gewählten [TOKEN] belegen
 **Appliances configuration->edit** hier kann man die Gerätekonfiguration editieren
 
 8. Test der lokalen Installtion
-http(s)://[Gira Homeserver IP]:[PORTXXXXX]/discovery?accessToken=[TOKEN]&messageId=xyz
+Durch Aufruf der nachfolgenden URL:
+`http(s)://[Gira Homeserver IP]:[PORTXXXXX]/discovery?accessToken=[TOKEN]&messageId=xyz`
+sollte folgender Response ausgegeben werden:
+`{"header": {"payloadVersion": "2", "namespace": "Alexa.ConnectedHome.Discovery", "name": "DiscoverAppliancesResponse", "messageId": "xyz"}, "payload": {"discoveredAppliances": []}}`
 
-## Anbindung des Skills auf Amazon
+## Amazon - Installation/Konfiguration
 TODO: Beschreibung muss analog zu [FHEM Punkte 1.3 - 1.6](http://www.fhemwiki.de/wiki/Alexa-Fhem) noch erstellt werden.
