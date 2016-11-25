@@ -41,11 +41,11 @@ Bausteineingang 3 mit gewählten [TOKEN] belegen
 **SSL-Certificate->show** Zum Einsehen des hochgeladenen SSL-Zertifikates  
 **Appliances configuration->edit** Zum Editieren der Gerätekonfiguration  
 8. Test der lokalen Installtion
-Durch Aufruf der nachfolgenden URL:
-`http(s)://[Gira Homeserver IP]:[PORTXXXXX]/discovery?accessToken=[TOKEN]&messageId=xyz`
-sollte folgender Response ausgegeben werden:
+Durch Aufruf der nachfolgenden URL:  
+`http(s)://[Gira Homeserver IP]:[PORTXXXXX]/discovery?accessToken=[TOKEN]&messageId=xyz`  
+sollte folgender Response ausgegeben werden:  
 `{"header": {"payloadVersion": "2", "namespace": "Alexa.ConnectedHome.Discovery", "name": "DiscoverAppliancesResponse", "messageId": "xyz"}, "payload": {"discoveredAppliances": []}}`  
 Nachdem man noch keine Geräte konfiguriert hat, ist das Array der "discoveredAppliances" noch leer.  
-
+  
 ## Amazon - Installation/Konfiguration
 TODO: Beschreibung muss analog zu [FHEM Punkte 1.3 - 1.6](http://www.fhemwiki.de/wiki/Alexa-Fhem) noch erstellt werden.
