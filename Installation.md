@@ -43,5 +43,8 @@ Bausteineingang 3 mit gewählten [TOKEN] belegen
 **SSL-Certificate->show** hier wird der Text des SSL-Zertifikats ausgegeben  
 **Appliances configuration->edit** hier kann man die Gerätekonfiguration editieren
 
-## Amazon
+8. Test der lokalen Installtion
+http(s)://[Gira Homeserver IP]:[PORTXXXXX]/discovery?accessToken=[TOKEN]&messageId=xyz
+
+## Anbindung des Skills auf Amazon
 TODO: Beschreibung muss analog zu [FHEM Punkte 1.3 - 1.6](http://www.fhemwiki.de/wiki/Alexa-Fhem) noch erstellt werden.
