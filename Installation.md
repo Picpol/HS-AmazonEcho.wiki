@@ -10,10 +10,9 @@ Folgende grundlegende Voraussetzungen sollten erfüllt sein, bevor du mit der Ei
 * Weiterleitung von [PORTXXXXX] vom Router auf den Gira Homeserver
 
 ## Self-Signed Zertifikat erstellen
-siehe auch:[Self Signed Zertifikat erstellen](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/testing-an-alexa-skill#h2_sslcert)  
-Hierfür kann auch die Vorlage cert.conf verwendet werden.
-Das Zertifikat sollte folgendes aussehen haben:
------BEGIN PRIVATE KEY-----  
+siehe auch: [Self Signed Zertifikat erstellen](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/testing-an-alexa-skill#h2_sslcert) (Hierfür kann auch die Vorlage cert.conf verwendet werden.)
+Das Zertifikat sollte folgendes aussehen haben:  
+>-----BEGIN PRIVATE KEY-----  
 ASLKJLlkJLKDASLK...  
 -----END PRIVATE KEY-----  
 -----BEGIN CERTIFICATE-----  
@@ -27,11 +26,12 @@ Das erstellte Zertifikat muss unter dem Namen "**amazonEchoSSL.cert**" ins hsupl
 
 1. Hsl-Datei "10013_Amazon Echo (10013)_V0.1.hsl" downloaden
 2. Importieren des Logibausteins im "Gira Experten" (Experten neu starten) - der Baustein wird in die Rubrik "#WJL" einsortiert
-3. Anlegen von zwei internen Kommunikationsobjekten "Amazon Echo Start/Stop" (1-bit) und "Amazon Echo Log" (14-Byte Text)
+3. Anlegen von zwei internen Kommunikationsobjekten "Amazon Echo Start/Stop" (1-bit) und "Amazon Echo Log" (14-Byte Text). Der Server im Baustein kann mit dem Kommunikationsobjekt "Amazon Echo Start/Stop" gestartet bzw. gestoppt werden. Damit der Server automatisch beim Start des Homeservers startet, kann man den Init-Wert mit 1 belegen. 
 4. Arbeitsblatt im grafischen Logikeditor anlegen und Baustein auf das Arbeitsblatt ziehen und wie folgt "verknüpfen":
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/hsLogikbaustein.png|alt=Homeserver Logikbaustein]]  
 Bausteineingang 2 mit gewählten [PORTXXXXX] belegen  
 Bausteineingang 3 mit gewählten [TOKEN] belegen
-5. 
+5. Im "Gira Experten" das Projekt "mit Bilder+Daten+Ansagen" auf den Homeserver übertragen
+6. Bei erfolgreicher Installation erscheint unter der Debug-Seite des Homeservers eine neue Rubrik "Amazon Echo Server"
 
 
