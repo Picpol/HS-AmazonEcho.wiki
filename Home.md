@@ -4,4 +4,4 @@ _sei denn diese beruhen auf einem grob fahrlässigen oder vorsätzlichen_
 _Handeln des Autors, seiner Erfüllungsgehilfen oder seiner gesetzlichen_
 _Vertreter._
 
-weitere Informationen siehe Installation
+**weitere Informationen siehe Installation**
