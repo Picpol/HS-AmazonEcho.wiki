@@ -1,5 +1,5 @@
 Grundvoraussetzung für alle folgenden Schritte ist, dass ein Amazon-Account vorhanden ist. Es wird davon ausgegangen, dass bereits für alle folgenden Amazon-Dienste vorab das Konto jeweils eingerichtet wurde, die Einrichtung dieser ist nicht Bestandteil dieser Anleitungen.  
-Für die spätere Kommunikation zwischen dem Logikbaustein und der Lambda-Funktion auf dem Amazon Web Service wird ein SSL-Zertifikat benötigt. Ein "Self-Signed" Zertifikat ist dafür ausreichend. 
+Für die spätere Kommunikation zwischen dem Logikbaustein und der Lambda-Funktion auf dem Amazon Web Service wird ein SSL-Zertifikat benötigt. Ein "Self-Signed" Zertifikat ist dafür ausreichend.  
 Zur Anbindung muss man sich einen freien Port aussuchen (im weiteren Dokument als <PORTXXXXX> bezeichnet), welchen man in seinem Internet-Router auf seinen Gira Homeserver weiterleitet.  
 Des Weiteren muss ein "beliebiger" Text als Access Token (im weiteren Dokument als <TOKEN> bezeichnet) für den Zugriff von aussen gewählt werden.  
 
