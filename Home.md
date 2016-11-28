@@ -6,7 +6,7 @@ _Vertreter._
 
 Ziel dieses Projekts ist die **Anbindung von Amazon-Echo (Alexa) über den Gira Homeserver an den KNX Bus** zur Gebäudeautomation. Kern dieser Anbindung ist ein für den Gira Homeserver entwickelter Logikbaustein und eine dazugehörige AWS (Amazon Web Service) Lambda-Function. In der aktuellen Implementierung V0.1 wurden über die Smart Home Skill API, die "Discovery Messages", "On/Off Messages" und die "Percentage Messages" umgesetzt.
 
-Die Kommunikationskette kann man sich vereinfacht so vorstellen:  
+Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:  
 **Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS.js Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
 
 **Voraussetzungen:**
@@ -18,4 +18,6 @@ Die Kommunikationskette kann man sich vereinfacht so vorstellen:
 * Amazon Konto
 * Amazon Developer Konto
 * Amazon Webservice Konto (Hinweis: für die Registrierung am AWS müssen Kreditkarteninformationen eingegeben werden)
+Die Einrichtung des AWS-Kontos ist zwar kostenlos, es fallen jedoch bei Überschreitung gewisser Schwellwerte (Anforderungen > 1 Mio pro Monat bzw. Rechenzeit > 3,2 Mio. Sekunden Rechenzeit pro Monat ) Kosten an.
+
 
