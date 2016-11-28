@@ -17,7 +17,8 @@ Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:
 * Port-Weiterleitung im Internet-Router
 * Amazon Konto
 * Amazon Developer Konto
-* Amazon Webservice Konto (Hinweis: für die Registrierung am AWS müssen Kreditkarteninformationen eingegeben werden)
-Die Einrichtung des AWS-Kontos ist zwar kostenlos, es fallen jedoch bei Überschreitung gewisser Schwellwerte (Anforderungen > 1 Mio pro Monat bzw. Rechenzeit > 3,2 Mio. Sekunden Rechenzeit pro Monat ) Kosten an.
+* Amazon Webservice Konto  
+Hinweis: für die Registrierung am AWS müssen Kreditkarteninformationen eingegeben werden.
+Die Einrichtung des AWS-Kontos ist zwar kostenlos, für die Nutzung der für den Smart Home Skill benötigten Lambda Funktion fallen jedoch bei Überschreitung gewisser Schwellwerte (Anforderungen > 1 Mio pro Monat bzw. Rechenzeit > 3,2 Mio. Sekunden Rechenzeit pro Monat) Kosten an.
 
 
