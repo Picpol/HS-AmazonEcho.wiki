@@ -17,7 +17,7 @@ Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:
 * Port-Weiterleitung im Internet-Router
 * Amazon Konto
 * Amazon Developer Konto
-* Amazon Webservice Konto  
+* Amazon Webservice Konto (AWS-Konto)
 
 **Hinweise zum AWS-Konto:**
 Achtung: für die Registrierung am AWS müssen **Kreditkarteninformationen** eingegeben werden.
