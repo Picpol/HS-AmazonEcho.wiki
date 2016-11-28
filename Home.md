@@ -20,10 +20,10 @@ Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:
 * Amazon Webservice Konto  
 
 **Hinweise zum AWS-Konto:**
-Achtung: für die Registrierung am AWS müssen Kreditkarteninformationen eingegeben werden.
+Achtung: für die Registrierung am AWS müssen **Kreditkarteninformationen **eingegeben werden.
 Die Einrichtung des AWS-Kontos ist zwar kostenlos, für die Nutzung der für den Smart Home Skill benötigten Lambda Funktion fallen jedoch bei Überschreitung gewisser Schwellwerte (Anforderungen > 1 Mio pro Monat bzw. Rechenzeit > 3,2 Mio. Sekunden Rechenzeit pro Monat) Kosten an.  
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/awsKosten.png|alt=AWS Kosteninformationen]]  
 
-Diese Schwellwerte sind jedoch weit davon entfernt von dem was man als einzelner Haushalt je erreichen dürfte.
+Diese Schwellwerte sind jedoch weit davon entfernt von dem, was man als einzelner Haushalt je erreichen dürfte.
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/awsKostenBsp.png|alt=AWS Kostenbeispiel]]  
 
