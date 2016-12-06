@@ -10,7 +10,7 @@ Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:
 **Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS.js Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
 
 **Voraussetzungen:**
-* Gira Homeserver (getestet mit Firmware 4.4)
+* Gira Homeserver (getestet mit Firmware 4.4 und 4.5)
 * Amazon Echo/Echo Dot
 * Self Signed SSL-Certificate
 * Dynamic DNS über MyFritz!, DynDns ...
