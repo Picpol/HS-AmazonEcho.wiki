@@ -12,9 +12,11 @@ Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch K
 Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:  
 **Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS.js Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
 
+Bevor man mit Alexa seine Geräte steuern kann, müssen diese Alexa bekannt sein. Dies wird mittels einem sogenannten "Discovery Requests" erreicht, welchen man jedesmal auslösen muss wenn man seine Gerätekonfiguration ändert.
+
 Die Einrichtung besteht hierbei aus folgenden Teilaufgaben:  
 1. Logikbaustein - Gira Homeserver  
-2. Konfiguration der steuerbaren Geräte  
+2. erste kleine JSON-Gerätekonfiguration, am besten mit nur ein oder zwei steuerbaren Geräte  
 3. SSL und Portweiterleitung  
 4. GiraHS.js als Lambda-Funktion - Amazon Web Services (AWS)  
 5. Smart-Home-Skill - Amazon Developer Konto  
