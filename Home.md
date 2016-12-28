@@ -27,7 +27,7 @@ Die Teilaufgaben 3,4 sowie 4,5 hängen gegenseitig voneinander ab. D.h. es müss
 Wenn man das geschafft hat, muss man seinen Smart-Home Skill noch innerhalb der Alexa-App aktivieren und in der Alexa App nach seinen steuerbaren Geräten suchen.
 
 **Voraussetzungen:**
-* Gira Homeserver (getestet mit Firmware 4.4 und 4.5)
+* Gira Homeserver (getestet mit Firmware 4.2, 4.4 und 4.5)
 * Amazon Echo/Echo Dot
 * Self Signed SSL-Certificate
 * Dynamic DNS über MyFritz!, DynDns ...
