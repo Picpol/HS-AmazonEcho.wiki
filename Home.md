@@ -22,7 +22,7 @@ Die Einrichtung besteht hierbei aus folgenden Teilaufgaben:
 5. Smart-Home-Skill - Amazon Developer Konto  
 6. Account Linking/Login With Amazon - Amazon Developer Konto  
 
-Die Teilaufgaben 3,4 sowie 4,5 hängen gegenseitig voneinander ab. D.h. es müssen jeweils gegenseitig Informationen eingetragen werden, was die Sache noch komplizierter macht.
+Die Teilaufgaben 4,5 sowie 5,6 hängen gegenseitig voneinander ab. D.h. es müssen jeweils gegenseitig Informationen eingetragen werden, was die Sache noch komplizierter macht.
 
 Wenn man das geschafft hat, muss man seinen Smart-Home Skill noch innerhalb der Alexa-App aktivieren und in der Alexa App nach seinen steuerbaren Geräten suchen.
 
