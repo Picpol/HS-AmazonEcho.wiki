@@ -11,7 +11,7 @@ In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API,
 * "Percentage Messages" 
 * und die "Temperature Control Messages" umgesetzt. 
 
-Zusätzlich kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. 
+**Zusätzlich** kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. 
 
 Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch Kommentare im Projektforum:  [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin) bzgl. der Einrichung der Amazon-Konfiguration) 
 
