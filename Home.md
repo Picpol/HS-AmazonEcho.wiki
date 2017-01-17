@@ -35,7 +35,7 @@ Die Teilaufgaben 4,5 sowie 5,6 hängen gegenseitig voneinander ab. D.h. es müss
 Wenn man das geschafft hat, muss man seinen Smart-Home Skill noch innerhalb der Alexa-App aktivieren und in der Alexa App nach seinen steuerbaren Geräten bzw. im Custom-Skill nach seinen KNX-Objekten suchen.
 
 **Voraussetzungen:**
-* Gira Homeserver (Firmware 4.2, 4.4 und 4.5)
+* Gira Homeserver (Firmware >= 4.2)
 * Amazon Echo/Echo Dot
 * Self Signed SSL-Certificate
 * Dynamic DNS über MyFritz!, DynDns ...
