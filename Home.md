@@ -4,6 +4,8 @@ _sei denn diese beruhen auf einem grob fahrlässigen oder vorsätzlichen_
 _Handeln des Autors, seiner Erfüllungsgehilfen oder seiner gesetzlichen_
 _Vertreter._
 
+Falls jemand das Projekt finanziell unterstützen möchte, kann er das gerne über Paypal https://www.paypal.me/Picpol tun.
+
 Ziel dieses Projekts ist die **Anbindung von Amazon-Echo (Alexa) über den Gira Homeserver an den KNX Bus** zur Gebäudeautomation. Kern dieser Anbindung ist ein für den Gira Homeserver entwickelter Logikbaustein und eine dazugehörige AWS (Amazon Web Service) Lambda-Function.  
 In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API, 
 * die "Discovery Messages"
