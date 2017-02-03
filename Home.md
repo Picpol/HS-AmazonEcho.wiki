@@ -52,3 +52,5 @@ Die Einrichtung des AWS-Kontos ist zwar kostenlos, für die Nutzung der für den
 Diese Schwellwerte sind jedoch weit davon entfernt von dem, was man als einzelner Haushalt je erreichen dürfte. Siehe nachfolgende Auswertung für mein Konto:  
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/awsKostenBsp.png|alt=AWS Beispielauswertung]]  
 
+
+[[weiter zu "0. Installation"|0. Installation]]
