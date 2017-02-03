@@ -17,7 +17,7 @@ Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch K
 
 **Hintergrundinformationen:**  
 Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:  
-**Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS.js Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
+**Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
 
 Bevor man mit Alexa seine Geräte mit dem Smart-Home Skill steuern kann, müssen diese Alexa bekannt sein. Dies wird mittels einem sogenannten "Discovery Requests" erreicht, welchen man jedesmal auslösen muss wenn man seine Gerätekonfiguration ändert. Der Mechanismus für den Custom Skill läuft nach einem ähnlichen Schema ab, hier müssen die zu steuernden/abzufragenden KNX-Objekte mittels des Sprachkommando's "Suche meine KNX Objekte" ermittelt werden.
 
