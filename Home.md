@@ -17,10 +17,6 @@ In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API,
 
 Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch Kommentare im Projektforum:  [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin) bzgl. der Einrichung der Amazon-Konfiguration) 
 
-**Hintergrundinformationen:**  
-Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:  
-**Amazon Echo/Dot <=> Amazon Developer Konto (Smart Home Skill) <=> Amazon AWS Konto (GiraHS Lambda Funktion) <=> GiraHS Logikbaustein <=> KNX Bus**
-
 **Voraussetzungen:**
 * Gira Homeserver (Firmware >= 4.2)
 * Amazon Echo/Echo Dot
@@ -30,6 +26,12 @@ Die Kommunikationskette kann man sich vereinfacht wie folgt vorstellen:
 * Amazon Konto
 * Amazon Developer Konto
 * Amazon Webservice Konto (AWS-Konto)
+
+### Anbindung
+[[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteA.png]]  
+
+:exclamation: **Achtung: Diese Form der Anbindung ist erst mit der kommenden V0.4 möglich** :exclamation:
+[[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteB.png]]  
 
 ### Hinweise zum AWS-Konto:   
 Achtung: für die Registrierung am AWS müssen **Kreditkarteninformationen** eingegeben werden.
