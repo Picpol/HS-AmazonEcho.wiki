@@ -30,7 +30,7 @@ Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch K
 ### Anbindung
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteA.png]]  
 
-:exclamation: **Achtung: Diese Form der Anbindung ist erst mit der kommenden V0.4 möglich** :exclamation:
+:exclamation: **Achtung: Diese Form der Anbindung wird erst mit der kommenden V0.4 möglich sein.** :exclamation:
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteB.png]]  
 
 ### Hinweise zum AWS-Konto:   
