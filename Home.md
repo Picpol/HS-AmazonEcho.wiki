@@ -30,9 +30,6 @@ Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch K
 ### Anbindung
 [[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteA.png]]  
 
-:exclamation: **Achtung: Diese Form der Anbindung wird erst mit der kommenden V0.4 möglich sein.** :exclamation:
-[[https://github.com/Picpol/HS-AmazonEcho/blob/master/images/anbindungVarianteB.png]]  
-
 ### Hinweise zum AWS-Konto:   
 Achtung: für die Registrierung am AWS müssen **Kreditkarteninformationen** eingegeben werden.
 Die Einrichtung des AWS-Kontos ist zwar kostenlos, für die Nutzung der für den Smart Home Skill benötigten Lambda Funktion, fallen jedoch bei Überschreitung gewisser Schwellwerte (Anforderungen > 1 Mio pro Monat bzw. Rechenzeit > 3,2 Mio. Sekunden Rechenzeit pro Monat) Kosten an.  
