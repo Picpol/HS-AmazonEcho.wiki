@@ -13,12 +13,14 @@ In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API
 * "Percentage Messages" 
 * und die "Temperature Control Messages" umgesetzt.  
 
+Leider bietet die Smart-Home Skill API derzeit nur die Möglichkeiten: Schalten, Steuern über Prozentwert (z.B. Dimmen oder Jalousie) und Setzen der Raumtemperatur.  
+
 Beispiele für daraus resultierende mögliche Sprachkommandos:  
 **Alexa**, schalte das Licht im Büro ein. (On/Off Message)  
 **Alexa**, stelle die Deckenleuchte im Esszimmer auf 60 Prozent. (Percentage Message)  
 **Alexa**, stelle das Wohnzimmer auf 21 Grad. (Temperature Control Messages)
 
-**Zusätzlich** kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. Beim Einsatz eines Custom Skill muss für jedes Alexa-Sprachkommando zusätzlich zwingend ein sogennantes **Aktivierungswort** verwendet werden.  
+Optional oder alternativ kann man den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem zusätzlich auch **Abfragen auf den KNX Bus** möglich sind. Bei Einsatz dieses Skills muss man jedoch für jedes Alexa-Sprachkommando zusätzlich zwingend ein sogennantes **Aktivierungswort** verwenden.  
 
 Beispiele möglicher Sprachkommandos bei Verwendung des Aktivierungswort "Home Server":  
 **Alexa sage Home Server**, schalte das Licht im Büro ein.  
