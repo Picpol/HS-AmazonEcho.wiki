@@ -19,10 +19,11 @@ Beispiele für daraus resultierende mögliche Sprachkommandos:
 **Alexa**, stelle das Wohnzimmer auf 21 Grad. (Temperature Control Messages)
 
 **Zusätzlich** kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. Beim Einsatz eines Custom Skill muss für jedes Alexa-Sprachkommando zusätzlich zwingend ein sogennantes **Aktivierungswort** verwendet werden.  
-Beispiele für den Custom Skill bei Verwendung des Aktivierungswort "Home Server":  
+
+Beispiele möglicher Sprachkommandos bei Verwendung des Aktivierungswort "Home Server":  
 **Alexa sage Home Server**, schalte das Licht im Büro ein.  
 **Alexa frage Home Server**, ob das Fenster im Büro geschlossen ist?  
-**Alexa frage Home Server**, wie ist die Außentemperatur?
+**Alexa frage Home Server**, wie ist die Außentemperatur?  
 **Alexa sage Home Server**, gib mir einen Statusbericht vom Haus.  
 
 Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch Kommentare im Projektforum:  [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin) bzgl. der Einrichung der Amazon-Konfiguration) 
