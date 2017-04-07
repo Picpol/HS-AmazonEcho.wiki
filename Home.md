@@ -13,7 +13,7 @@ In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API
 * "Percentage Messages" 
 * und die "Temperature Control Messages" umgesetzt.  
 
-Leider bietet die Smart-Home Skill API derzeit nur die Möglichkeiten: Schalten, Steuern über Prozentwert (z.B. Dimmen oder Jalousie) und Setzen der Raumtemperatur.  
+Leider bietet die Amazon Smart-Home Skill API derzeit nur die Möglichkeiten: Schalten, Steuern über Prozentwert (z.B. Dimmen oder Jalousie) und Setzen der Raumtemperatur.  
 
 Beispiele für daraus resultierende mögliche Sprachkommandos:  
 **Alexa**, schalte das Licht im Büro ein. (On/Off Message)  
