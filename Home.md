@@ -7,13 +7,23 @@ _Vertreter._
 Falls jemand das Projekt finanziell unterstützen möchte, kann er das gerne über Paypal https://www.paypal.me/Picpol tun.
 
 Ziel dieses Projekts ist die **Anbindung von Amazon-Echo (Alexa) über den Gira Homeserver an den KNX Bus** zur Gebäudeautomation. Kern dieser Anbindung ist ein für den Gira Homeserver entwickelter Logikbaustein und eine dazugehörige AWS (Amazon Web Service) Lambda-Function.  
-In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API, 
+In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API
 * die "Discovery Messages"
 * "On/Off Messages"
 * "Percentage Messages" 
-* und die "Temperature Control Messages" umgesetzt. 
+* und die "Temperature Control Messages" umgesetzt.  
 
-**Zusätzlich** kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. 
+Beispiele für daraus resultierende mögliche Sprachkommandos:  
+**Alexa**, schalte das Licht im Büro ein. (On/Off Message)  
+**Alexa**, stelle die Deckenleuchte im Esszimmer auf 60 Prozent. (Percentage Message)  
+**Alexa**, stelle das Wohnzimmer auf 21 Grad. (Temperature Control Messages)
+
+**Zusätzlich** kann man optional den in diesem "Softwarepaket" enthaltenen **Custom Skill** anbinden, mit welchem auch **Abfragen auf den KNX Bus** möglich sind. Beim Einsatz eines Custom Skill muss für jedes Alexa-Sprachkommando zusätzlich zwingend ein sogennantes **Aktivierungswort** verwendet werden.  
+Beispiele für den Custom Skill bei Verwendung des Aktivierungswort "Home Server":  
+**Alexa sage Home Server**, schalte das Licht im Büro ein.  
+**Alexa frage Home Server**, ob das Fenster im Büro geschlossen ist?  
+**Alexa frage Home Server**, wie ist die Außentemperatur?
+**Alexa sage Home Server**, gib mir einen Statusbericht vom Haus.  
 
 Die Einrichtung ist leider relativ umfangreich und nicht ganz ohne (siehe auch Kommentare im Projektforum:  [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin) bzgl. der Einrichung der Amazon-Konfiguration) 
 
