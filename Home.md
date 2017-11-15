@@ -1,10 +1,10 @@
+:exclamation:Inzwischen gibt es die Gira HomeServer - Alexa Anbindung von mir auch als kommerzielles Produkt. Weitere Informationen unter http://alexa-knx.de :exclamation:
+
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
 _oder Vermögensschäden, die durch das Benutzen des Programms entstehen, es_
 _sei denn diese beruhen auf einem grob fahrlässigen oder vorsätzlichen_
 _Handeln des Autors, seiner Erfüllungsgehilfen oder seiner gesetzlichen_
 _Vertreter._
-
-Falls jemand das Projekt finanziell unterstützen möchte, kann er das gerne über Paypal https://www.paypal.me/Picpol tun.
 
 Ziel dieses Projekts ist die **Anbindung von Amazon-Echo (Alexa) über den Gira Homeserver an den KNX Bus** zur Gebäudeautomation. Kern dieser Anbindung ist ein für den Gira Homeserver entwickelter Logikbaustein und eine dazugehörige AWS (Amazon Web Service) Lambda-Function.  
 In der aktuellen Implementierung V0.3 wurden über die Smart Home Skill API
