@@ -1,7 +1,7 @@
 :exclamation:**Jetzt gibt es die "Alexa-Gira HomeServer" Anbindung von mir auch als fertiges Produkt.  
 Neue Features:**  
 * einfach als Skill zu aktivieren, es muss nur noch der Logikbaustein installiert werden
-* arbeitet ohne Portfreigabe (somit auch kein SSL-Zertifikat)
+* arbeitet ohne Portfreigabe (somit auch kein SSL-Zertifikat notwendig)
 * überarbeitete und verbesserte Funktionalität  
 
 **Weitere Informationen unter http://alexa-knx.de :exclamation:**
