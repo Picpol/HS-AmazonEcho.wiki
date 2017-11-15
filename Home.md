@@ -1,7 +1,7 @@
 :exclamation:**Jetzt gibt es die "Alexa-Gira HomeServer" Anbindung von mir auch als fertiges Produkt. Neue Features:**  
 * kein Amazon Developer Konto notwendig
 * keine Portfreigabe notwendig (somit auch kein SSL-Zertifikat)
-* überarbeitete und verbesserte Funktionalität
+* überarbeitete und verbesserte Funktionalität  
 **Weitere Informationen unter http://alexa-knx.de :exclamation:**
 
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
