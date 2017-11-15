@@ -1,7 +1,4 @@
-:exclamation:
-**Jetzt gibt es die "Alexa-Gira HomeServer" Anbindung von mir auch als fertiges Produkt. Weitere Informationen unter http://alexa-knx.de 
-** 
-:exclamation:
+** :exclamation:Jetzt gibt es die "Alexa-Gira HomeServer" Anbindung von mir auch als fertiges Produkt. Weitere Informationen unter http://alexa-knx.de :exclamation: **
 
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
 _oder Vermögensschäden, die durch das Benutzen des Programms entstehen, es_
