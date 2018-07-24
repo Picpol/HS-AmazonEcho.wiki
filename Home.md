@@ -6,7 +6,8 @@ Neue Features:**
 
 **Weitere Informationen unter http://alexa-knx.de :exclamation:**
 
-❗️ **Hinweis:** Amazon hat zwischenzeitlich fast alle Eingabemasken komplett umgestaltet ❗️ 
+❗️ **Hinweis:** Amazon hat zwischenzeitlich fast alle Eingabemasken komplett umgestaltet.
+D.h. es ist fraglich, inwieweit diese Anleitung hier wirklich noch hilfreich ist. ❗️ 
 
 
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
