@@ -6,6 +6,9 @@ Neue Features:**
 
 **Weitere Informationen unter http://alexa-knx.de :exclamation:**
 
+❗️ **Hinweis:** Amazon hat zwischenzeitlich fast alle Eingabemasken komplett umgestaltet ❗️ 
+
+
 _Der Autor dieses Programms haftet nicht für Schäden an Soft- oder Hardware_
 _oder Vermögensschäden, die durch das Benutzen des Programms entstehen, es_
 _sei denn diese beruhen auf einem grob fahrlässigen oder vorsätzlichen_
